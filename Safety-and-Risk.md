@@ -26,6 +26,11 @@ RAM has two script states:
 
 Do not trust scripts just because they "look clean". Read them line by line.
 
+Also note:
+
+- Script permissions default to OFF.
+- `ram.invoke(...)` is allowlisted; scripts cannot call every internal command.
+
 ## Safer defaults
 
 - Keep servers bound to `127.0.0.1` unless you really need LAN access.

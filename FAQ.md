@@ -30,7 +30,11 @@ Yes. Scripts can define UI elements through `ram.ui.*` and react to UI events wi
 
 ## Can scripts call all RAM commands?
 
-Yes, through `ram.invoke(...)`, but only when trusted mode and permissions allow it.
+No.
+
+`ram.invoke(...)` is intentionally allowlisted to runtime-safe commands (account actions, launch/close, presence, botting/web server/nexus controls, theme).
+
+Script CRUD and other high-impact maintenance commands are blocked from scripts.
 
 ## Can I expose RAM to other devices on my LAN?
 

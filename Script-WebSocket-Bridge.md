@@ -16,6 +16,8 @@ You can do this cleanly with Script Manager using HTTP + WebSocket.
 
 This keeps Discord logic outside RAM and keeps RAM focused on account operations.
 
+Because RAM blocks private-network targets by default, local bridge URLs must opt in with `allowPrivateNetwork: true`.
+
 ## Why use WebSocket in this setup
 
 - lower latency than polling
@@ -57,6 +59,7 @@ From bridge -> RAM:
 ```js
 const wsEndpoint = await ram.settings.get("wsEndpoint", "ws://127.0.0.1:3847/ram");
 const httpEndpoint = await ram.settings.get("endpoint", "http://127.0.0.1:3847/ram/bridge");
+const authToken = await ram.settings.get("token", "");
 const intervalMs = Number(await ram.settings.get("intervalMs", 5000));
 
 let wsConnectionId = "";
@@ -90,7 +93,10 @@ ram.ws.on(async (evt) => {
 });
 
 try {
-  const ws = await ram.ws.connect({ url: wsEndpoint });
+  const ws = await ram.ws.connect({
+    url: wsEndpoint,
+    allowPrivateNetwork: true,
+  });
   wsConnectionId = ws.connectionId;
   ram.info("WS connected", wsConnectionId);
 } catch (err) {
@@ -114,7 +120,11 @@ while (true) {
       const res = await ram.http.request({
         url: httpEndpoint + "/status",
         method: "POST",
-        headers: { "content-type": "application/json" },
+        allowPrivateNetwork: true,
+        headers: {
+          "content-type": "application/json",
+          ...(authToken ? { authorization: "Bearer " + authToken } : {}),
+        },
         body: payload,
       });
       if (res.json && Array.isArray(res.json.actions)) {
@@ -138,6 +148,7 @@ while (true) {
 - Add command allowlist in bridge server.
 - Validate `userId/placeId` types before invoking.
 - Keep a clear audit log for who requested what action.
+- Require and verify a signed token on bridge requests.
 
 ## Permissions needed in RAM script
 
@@ -147,3 +158,5 @@ while (true) {
 - Allow HTTP: **ON** (for fallback)
 - Allow Window: **ON**
 - Allow Settings: **ON** (if script reads endpoint config)
+
+Remember: scripts start with permissions OFF, so enable these toggles explicitly for bridge scripts.
