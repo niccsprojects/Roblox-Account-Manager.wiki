@@ -6,11 +6,11 @@ This is great for dashboards, local bots, or orchestration scripts, but it shoul
 
 ## Enable it
 
-1. Open `Settings -> Developer` and enable Web Server.
-2. Open `Settings -> WebServer`.
-3. Set a password.
-4. Enable only the permissions you need (`GetAccounts`, `LaunchAccount`, etc).
-5. Keep external connections disabled unless required.
+1. Open `Settings -> Developer` and enable Web Server
+2. Open `Settings -> WebServer`
+3. Set a password
+4. Enable only the permissions you need (`GetAccounts`, `LaunchAccount`, etc)
+5. Keep external connections disabled unless required
 
 ## Endpoint style
 
@@ -33,13 +33,6 @@ RAM supports legacy and v2 style endpoints. Typical examples:
 - Sync account list to a local panel
 - Trigger launch/close actions from another app
 - Pull account metadata for automation decisions
-
-## Security checklist
-
-- [ ] Password set and not trivial
-- [ ] Only required permissions enabled
-- [ ] External connections disabled when not needed
-- [ ] Local firewall rules verified
 
 ## Basic example (JavaScript)
 
