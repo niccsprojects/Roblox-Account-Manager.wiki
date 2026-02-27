@@ -69,7 +69,7 @@ Check:
 
 ## Last resort sanity reset
 
-1. Stop RAM.
-2. Backup your data files.
-3. Start RAM with minimal settings.
-4. Re-enable advanced features one by one.
+1. Stop RAM
+2. Backup your data files
+3. Start RAM with minimal settings
+4. Re-enable advanced features one by one
