@@ -22,6 +22,6 @@ If you are new, start with **Getting Started**. If you are automating, jump to *
 
 ### Notes
 
-- RAM v4 is actively developed. Some behavior changes between beta builds are normal.
-- If you are using dangerous automation features, keep your own scripts versioned and backed up.
-- Never run random scripts from people you do not trust.
+- RAM v4 is actively developed. Some behavior changes between beta builds are normal
+- If you are using dangerous automation features, keep your own scripts versioned and backed up
+- Never run random scripts from people you do not trust
