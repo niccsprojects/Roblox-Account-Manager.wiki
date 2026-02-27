@@ -130,10 +130,3 @@ ram.ui.on(async (evt) => {
   }
 });
 ```
-
-## Practical advice
-
-- Keep one script focused on one job.
-- Turn on only the permissions the script actually needs.
-- Use script settings for endpoints, tokens, and intervals.
-- Add reconnect/backoff logic for long-running loops.
