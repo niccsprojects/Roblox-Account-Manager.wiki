@@ -23,22 +23,22 @@ From the server side, RAM tracks:
 
 ## Practical usage
 
-- Use Nexus when you need command-style control over connected clients.
-- Use Web API when you need plain HTTP request/response automation.
-- Use Script Manager when you want RAM-native logic with UI, settings, and logs.
+- Use Nexus when you need command-style control over connected clients
+- Use Web API when you need plain HTTP request/response automation
+- Use Script Manager when you want RAM-native logic with UI, settings, and logs
 
 Many setups use all 3 together.
 
 ## Safety reminders
 
-- Keep Nexus local where possible.
-- Do not expose Nexus blindly to public networks.
-- Validate all external command payloads.
+- Keep Nexus local where possible
+- Do not expose Nexus blindly to public networks
+- Validate all external command payloads
 
 ## Typical workflow
 
-1. Start Nexus server in RAM.
-2. Confirm connections appear in Nexus dialog.
-3. Send a simple no-risk test command.
-4. Watch returned logs/events.
-5. Scale up only after stable behavior.
+1. Start Nexus server in RAM
+2. Confirm connections appear in Nexus dialog
+3. Send a simple no-risk test command
+4. Watch returned logs/events
+5. Scale up only after stable behavior
