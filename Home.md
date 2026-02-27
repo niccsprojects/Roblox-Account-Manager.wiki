@@ -18,7 +18,6 @@ If you are new, start with **Getting Started**. If you are automating, jump to *
 - [Web API](Web-API)
 - [Nexus Account Control](Nexus-Account-Control)
 - [Script Manager](Script-Manager)
-- [Script WebSocket Bridge](Script-WebSocket-Bridge)
 
 ### Notes
 
