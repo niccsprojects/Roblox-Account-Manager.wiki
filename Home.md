@@ -1,10 +1,6 @@
 ## Roblox Account Manager Wiki
 
-Welcome. This wiki is the practical companion to the README.
-
-It is written for people who actually use RAM every day: alt grinders, server organizers, and developers wiring RAM into other tools.
-
-If you are new, start with **Getting Started**. If you are automating, jump to **Web API** and **Script Manager**.
+Welcome. If you are new, start with **Getting Started**. If you are automating, jump to **Web API** and **Script Manager**.
 
 ### Start Here
 
